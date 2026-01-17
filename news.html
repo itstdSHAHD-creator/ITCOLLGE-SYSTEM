@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأخبار والأنشطة - كلية تقنية المعلومات</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <img src="css/images/logo.png" alt="شعار كلية تقنية المعلومات " class="logo">
+                <div>
+                    <h1 class="faculty-name">كلية تقنية المعلومات</h1>
+                    <h2 class="university-name">جامعة بنغازي</h2>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about-us.html" class="nav-link">عن الكلية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="departments.html" class="nav-link">الأقسام</a>
+                </li>
+                <li class="nav-item">
+                    <a href="news.html" class="nav-link">الأخبار والأنشطة</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact-us.html" class="nav-link">اتصل بنا</a>
+                </li>
+                <li class="nav-item">
+                    <a href="student-register.html" class="nav-link">تسجيل الطلاب</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">تسجيل الدخول</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" id="themeToggleBtn">تبديل النمط</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">الأخبار والأنشطة</h1>
+                <p class="page-subtitle">آخر الأخبار والإعلانات من الكلية</p>
+            </div>
+
+            <div class="content-section">
+                <h2 class="section-title">آخر الأخبار</h2>
+                <div class="activity-grid" id="newsGrid">
+                    <!-- News items will be loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3 class="footer-title">كلية تقنية المعلومات</h3>
+                    <p class="footer-text">جامعة بنغازي - كلية متخصصة في مجال تكنولوجيا المعلومات والاتصالات، تأسست لتقديم تعليم عالي الجودة يواكب التطورات التقنية الحديثة.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">الرئيسية</a></li>
+                        <li><a href="about-us.html" class="footer-link">عن الكلية</a></li>
+                        <li><a href="departments.
+                          html" class="footer-link">الأقسام</a></li>
+                        <li><a href="news.html" class="footer-link">الأخبار والأنشطة</a></li>
+                        <li><a href="contact-us.html" class="footer-link">اتصل بنا</a></li>
+                        <li><a href="student-register.html" class="footer-link">تسجيل الطلاب</a></li>
+                        <li><a href="login.html" class="footer-link">تسجيل الدخول</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">معلومات التواصل</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <span class="contact-text">شارع عمر المختار، بنغازي، ليبيا</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                            <span class="contact-text">+218 21 123 4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <span class="contact-text">it@uob.edu.ly</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-globe"></i></span>
+                            <span class="contact-text">www.uob.edu.ly/it</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">أوقات العمل</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>الأحد - الخميس:</strong> 8:00 صباحًا - 4:00 مساءً</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>الجمعة:</strong> 8:00 صباحًا - 1:00 مساءً</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>السبت:</strong> مغلق</span>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <a href="contact-us.html" class="btn btn-primary">إرسل رسالة</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2026 كلية تقنية المعلومات - جامعة بنغازي. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        تم إرسال الرسالة بنجاح!
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Load news data
+        document.addEventListener('DOMContentLoaded', function() {
+            // News data (in a real app, this would come from a database or API)
+            const newsData = [
+                {
+                    id: 1,
+                    title: 'إعلان عن فتح باب التسجيل للعام الدراسي الجديد',
+                    date: '05 يناير 2026',
+                    content: 'تعلن كلية تقنية المعلومات عن فتح باب التسجيل للعام الدراسي الجديد 2026/2027 للطلاب الجدد والمحولين، ويمكن التسجيل عبر الموقع الإلكتروني للجامعة.'
+                },
+                {
+                    id: 2,
+                    title: 'ورشة عمل حول الذكاء الاصطناعي والتعلم الآلي',
+                    date: '02 يناير 2026',
+                    content: 'تعقد الكلية ورشة عمل يوم الخميس القادم بحضور د. أحمد علي، المتخصص في مجال الذكاء الاصطناعي، وسيتم خلالها مناقشة آخر التطورات في هذا المجال.'
+                    },
+                {
+                    id: 3,
+                    title: 'نتائج امتحانات الفصل الأول',
+                    date: '28 ديسمبر 2025',
+                    content: 'تم إعلان نتائج امتحانات الفصل الدراسي الأول للعام الجامعي 2025/2026، ويمكن للطلاب الاطلاع على نتائجهم عبر النظام الإلكتروني للجامعة.'
+                },
+                {
+                    id: 4,
+                    title: 'مسابقة برمجية محلية',
+                    date: '15 ديسمبر 2025',
+                    content: 'فاز فريق من طلاب قسم علوم الحاسوب بالمركز الأول في المسابقة المحلية للبرمجيات التي نظمتها الكلية، وسيمثل الفريق الجامعة في المسابقة الوطنية.'
+                },
+                {
+                    id: 5,
+                    title: 'زيارة ميدانية لشركة تقنية محلية',
+                    date: '05 ديسمبر 2025',
+                    content: 'قام طلاب قسم هندسة البرمجيات بزيارة ميدانية لشركة تقنية محلية للاطلاع على بيئات العمل الفعلية وتطبيقات البرمجيات في السوق.'
+                }
+            ];
+            
+            // Load news into grid
+            const newsGrid = document.getElementById('newsGrid');
+            
+            newsData.forEach(news => {
+                const newsCard = document.createElement('div');
+                newsCard.className = 'activity-card';
+                newsCard.innerHTML = `
+                    <h3 class="activity-title">${news.title}</h3>
+                    <p class="activity-date">تاريخ النشر: ${news.date}</p>
+                    <div class="activity-content">
+                        <p>${news.content}</p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="context-menu">
+                            <button class="context-btn"><i class="fas fa-ellipsis-v"></i></button>
+                            <div class="context-dropdown">
+                                <a href="#" class="context-item">عرض التفاصيل</a>
+                                <a href="#" class="context-item">حذف</a>
+                                <a href="#" class="context-item">قراءة</a>
+                                <a href="#" class="context-item">غير مقروء</a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                newsGrid.appendChild(newsCard);
+            });
+        });
+    </script>
+</body>
+</html>

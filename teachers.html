@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المدرسين - كلية تقنية المعلومات</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <img src="css/images/logo.png" alt="شعار جامعة بنغازي" class="logo">
+                <div>
+                    <h1 class="faculty-name">كلية تقنية المعلومات</h1>
+                    <h2 class="university-name">جامعة بنغازي</h2>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about-us.html" class="nav-link">عن الكلية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="departments.html" class="nav-link">الأقسام</a>
+                </li>
+                <li class="nav-item">
+                    <a href="news.html" class="nav-link">الأخبار والأنشطة</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact-us.html" class="nav-link">اتصل بنا</a>
+                </li>
+                <li class="nav-item">
+                    <a href="student-register.html" class="nav-link">تسجيل الطلاب</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">تسجيل الدخول</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" id="themeToggleBtn">تبديل النمط</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title" id="teachersTitle">قائمة المدرسين</h1>
+                <p class="page-subtitle" id="teachersSubtitle">أعضاء هيئة التدريس في القسم</p>
+            </div>
+
+            <div class="content-section">
+                <h2 class="section-title">قائمة المدرسين</h2>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>الاسم</th>
+                                <th>الدرجة العلمية</th>
+                                <th>التخصص</th>
+                                <th>البريد الإلكتروني</th>
+                                <th>إجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody id="teachersTableBody">
+                            <!-- Teachers will be loaded dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3 class="footer-title">كلية تقنية المعلومات</h3>
+                    <p class="footer-text">جامعة بنغازي - كلية متخصصة في مجال تكنولوجيا المعلومات والاتصالات، تأسست لتقديم تعليم عالي الجودة يواكب التطورات التقنية الحديثة.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">الرئيسية</a></li>
+                        <li><a href="about-us.html" class="footer-link">عن الكلية</a></li>
+                        <li><a href="departments.html" class="footer-link">الأقسام</a></li>
+                        <li><a href="news.html" class="footer-link">الأخبار والأنشطة</a></li>
+                        <li><a href="contact-us.html" class="footer-link">اتصل بنا</a></li>
+                        <li><a href="student-register.html" class="footer-link">تسجيل الطلاب</a></li>
+                        <li><a href="login.html" class="footer-link">تسجيل الدخول</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">معلومات التواصل</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <span class="contact-text">شارع عمر المختار، بنغازي، ليبيا</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                            <span class="contact-text">+218 21 123 4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <span class="contact-text">it@uob.edu.ly</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-globe"></i></span>
+                            <span class="contact-text">www.uob.edu.ly/it</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">أوقات العمل</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>الأحد - الخميس:</strong> 8:00 صباحًا - 4:00 مساءً</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>الجمعة:</strong> 8:00 صباحًا - 1:00 مساءً</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>السبت:</strong> مغلق</span>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <a href="contact-us.html" class="btn btn-primary">إرسل رسالة</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2026 كلية تقنية المعلومات - جامعة بنغازي. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        تم إرسال الرسالة بنجاح!
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Load teachers data based on URL parameter
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const dept = urlParams.get('dept') || 'cs';
+            
+            // Teacher data (in a real app, this would come from a database or API)
+            const teachersData = {
+                cs: [
+                    { id: 1, name: 'د. أحمد علي', degree: 'دكتوراه', specialization: 'ذكاء اصطناعي', email: 'ahmed.ali@uob.edu.ly' },
+                    { id: 2, name: 'د. سارة محمد', degree: 'ماجستير', specialization: 'هياكل بيانات', email: 'sara.mohamed@uob.edu.ly' },
+                    { id: 3, name: 'د. خالد حسن', degree: 'دكتوراه', specialization: 'قواعد بيانات', email: 'khaled.hassan@uob.edu.ly' },
+                    { id: 4, name: 'د. ليلى عبد الله', degree: 'ماجستير', specialization: 'خوارزميات', email: 'layla.abdullah@uob.edu.ly' },
+                    { id: 5, name: 'د. يوسف محمود', degree: 'دكتوراه', specialization: 'حوسبة سحابية', email: 'yusuf.mahmoud@uob.edu.ly' }
+                ],
+                is: [
+                    { id: 1, name: 'د. فاطمة سعيد', degree: 'دكتوراه', specialization: 'تحليل نظم', email: 'fatima.saeed@uob.edu.ly' },
+                    { id: 2, name: 'د. محمد كمال', degree: 'ماجستير', specialization: 'إدارة مشاريع', email: 'mohamed.kamal@uob.edu.ly' },
+                    { id: 3, name: 'د. نورا أحمد', degree: 'دكتوراه', specialization: 'أمن معلومات', email: 'nora.ahmed@uob.edu.ly' },
+                    { id: 4, name: 'د. عدنان عبد الرحمن', degree: 'ماجستير', specialization: 'قواعد بيانات', email: 'adnan.abd@uob.edu.ly' },
+                    { id: 5, name: 'د. منى خالد', degree: 'دكتوراه', specialization: 'تحليل بيانات', email: 'mona.khalid@uob.edu.ly' }
+                ],
+                se: [
+                    { id: 1, name: 'د. رamy حسن', degree: 'دكتوراه', specialization: 'هندسة برمجيات', email: 'ramy.hassan@uob.edu.ly' },
+                    { id: 2, name: 'د. سلمى عبد الله', degree: 'ماجستير', specialization: 'اختبار برمجيات', email: 'salma.abdullah@uob.edu.ly' },
+                    { id: 3, name: 'د. عماد محمد', degree: 'دكتوراه', specialization: 'إدارة مشاريع', email: 'emad.mohamed@uob.edu.ly' },
+                    { id: 4, name: 'د. آية سعيد', degree: 'ماجستير', specialization: 'جودة برمجيات', email: 'aya.saeed@uob.edu.ly' },
+                    { id: 5, name: 'د. أيمن علي', degree: 'دكتوراه', specialization: 'تطوير برمجيات', email: 'ayman.ali@uob.edu.ly' }
+                ],
+                net: [
+                    { id: 1, name: 'د. سامر حسن', degree: 'دكتوراه', specialization: 'شبكات', email: 'samer.hassan@uob.edu.ly' },
+                    { id: 2, name: 'د. منى عبد الله', degree: 'ماجستير', specialization: 'أمن سيبراني', email: 'mona.abdullah@uob.edu.ly' },
+                    { id: 3, name: 'د. فارس محمد', degree: 'دكتوراه', specialization: 'اتصالات', email: 'fares.mohamed@uob.edu.ly' },
+                    { id: 4, name: 'د. نادية سعيد', degree: 'ماجستير', specialization: 'إنترنت أشياء', email: 'nadia.saeed@uob.edu.ly' },
+                    { id: 5, name: 'د. زيد خالد', degree: 'دكتوراه', specialization: 'حوسبة سحابية', email: 'zaid.khalid@uob.edu.ly' }
+                ]
+            };
+            
+            // Update page title
+            const deptNames = {
+                cs: 'علوم الحاسوب',
+                is: 'نظم المعلومات',
+                se: 'هندسة البرمجيات',
+                net: 'الشبكات'
+            };
+            
+            document.getElementById('teachersTitle').textContent ='قائمة المدرسين - ${deptNames[dept]}';
+            document.getElementById('teachersSubtitle').textContent = 'أعضاء هيئة التدريس في القسم ${deptNames[dept]}';
+            
+            // Load teachers into table
+            const teachersTableBody = document.getElementById('teachersTableBody');
+            const teachers = teachersData[dept] || teachersData.cs;
+            
+            teachers.forEach(teacher => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>${teacher.name}</td>
+                    <td>${teacher.degree}</td>
+                    <td>${teacher.specialization}</td>
+                    <td><a href="mailto:${teacher.email}">${teacher.email}</a></td>
+                    <td>
+                        <div class="context-menu">
+                          <button class="context-btn"><i class="fas fa-ellipsis-v"></i></button>
+                            <div class="context-dropdown">
+                                <a href="#" class="context-item">تعديل</a>
+                                <a href="#" class="context-item">عرض التفاصيل</a>
+                            </div>
+                        </div>
+                    </td>
+                `;
+                teachersTableBody.appendChild(row);
+            });
+        });
+    </script>
+</body>
+</html>

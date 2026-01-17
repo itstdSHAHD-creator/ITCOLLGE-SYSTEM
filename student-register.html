@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الطلاب - كلية تقنية المعلومات</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <img src="css/images/logo.png" alt="شعار كلبة تقنية المعلومات" class="logo">
+                <div>
+                    <h1 class="faculty-name">كلية تقنية المعلومات</h1>
+                    <h2 class="university-name">جامعة بنغازي</h2>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about-us.html" class="nav-link">عن الكلية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="departments.html" class="nav-link">الأقسام</a>
+                </li>
+                <li class="nav-item">
+                    <a href="news.html" class="nav-link">الأخبار والأنشطة</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact-us.html" class="nav-link">اتصل بنا</a>
+                </li>
+                <li class="nav-item">
+                    <a href="student-register.html" class="nav-link">تسجيل الطلاب</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">تسجيل الدخول</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" id="themeToggleBtn">تبديل النمط</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title">تسجيل الطلاب</h1>
+                <p class="page-subtitle">املأ النموذج التالي لتسجيلك في الكلية</p>
+            </div>
+
+            <div class="content-section">
+                <h2 class="section-title">نموذج التسجيل</h2>
+                <div class="student-register-form">
+                    <form id="studentRegisterForm" class="form-container">
+                        <div class="form-group">
+                            <label for="studentID" class="form-label">رقم الطالب</label>
+                            <input type="text" id="studentID" class="form-input" required pattern="\d+" title="يجب أن يكون الرقم عدداً">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentEnName" class="form-label">الاسم باللغة الإنجليزية</label>
+                            <input type="text" id="studentEnName" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentArbName" class="form-label">الاسم باللغة العربية</label>
+                            <input type="text" id="studentArbName" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentPassword" class="form-label">كلمة المرور</label>
+                            <input type="password" id="studentPassword" class="form-input" required minlength="6">
+                        </div>
+                        
+                        <div class="form-group">
+                          <label for="studentDepartmentName" class="form-label">اسم القسم</label>
+                            <select id="studentDepartmentName" class="form-input" required>
+                                <option value="">اختر القسم</option>
+                                <option value="علوم الحاسوب">علوم الحاسوب</option>
+                                <option value="نظم المعلومات">نظم المعلومات</option>
+                                <option value="هندسة البرمجيات">هندسة البرمجيات</option>
+                                <option value="الشبكات">الشبكات</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentDepartmentID" class="form-label">رقم القسم</label>
+                            <input type="text" id="studentDepartmentID" class="form-input" required pattern="\d+" title="يجب أن يكون الرقم عدداً">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentEmail" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" id="studentEmail" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentPhone" class="form-label">رقم الهاتف</label>
+                            <input type="tel" id="studentPhone" class="form-input" required pattern="\+?\d{1,15}" title="يرجى إدخال رقم هاتف صالح">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentGender" class="form-label">الجنس</label>
+                            <select id="studentGender" class="form-input" required>
+                                <option value="">اختر الجنس</option>
+                                <option value="ذكر">ذكر</option>
+                                <option value="أنثى">أنثى</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentBoD" class="form-label">تاريخ الميلاد</label>
+                            <input type="date" id="studentBoD" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="form-submit">تسجيل الطالب</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3 class="footer-title">كلية تقنية المعلومات</h3>
+                    <p class="footer-text">جامعة بنغازي - كلية متخصصة في مجال تكنولوجيا المعلومات والاتصالات، تأسست لتقديم تعليم عالي الجودة يواكب التطورات التقنية الحديثة.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">الرئيسية</a></li>
+                        <li><a href="about-us.html" class="footer-link">عن الكلية</a></li>
+                        <li><a href="departments.html" class="footer-link">الأقسام</a></li>
+                        <li><a href="news.html" class="footer-link">الأخبار والأنشطة</a></li>
+                        <li><a href="contact-us.html" class="footer-link">اتصل بنا</a></li>
+                        <li><a href="student-register.html" class="footer-link">تسجيل الطلاب</a></li>
+                        <li><a href="login.html" class="footer-link">تسجيل الدخول</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">معلومات التواصل</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <span class="contact-text">شارع عمر المختار، بنغازي، ليبيا</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                            <span class="contact-text">+218 21 123 4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <span class="contact-text">it@uob.edu.ly</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-globe"></i></span>
+                            <span class="contact-text">www.uob.edu.ly/it</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">أوقات العمل</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>الأحد - الخميس:</strong> 8:00 صباحًا - 4:00 مساءً</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>الجمعة:</strong> 8:00 صباحًا - 1:00 مساءً</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>السبت:</strong> مغلق</span>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <a href="contact-us.html" class="btn btn-primary">إرسل رسالة</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2026 كلية تقنية المعلومات - جامعة بنغازي. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        تم إرسال الرسالة بنجاح!
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Student registration form submission
+        document.addEventListener('DOMContentLoaded', function() {
+            const studentRegisterForm = document.getElementById('studentRegisterForm');
+            
+            if (studentRegisterForm) {
+                studentRegisterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Validate form
+                    const studentID = document.getElementById('studentID');
+                    const studentEnName = document.getElementById('studentEnName');
+                    const studentArbName = document.getElementById('studentArbName');
+                    const studentPassword = document.getElementById('studentPassword');
+                    const studentDepartmentName = document.getElementById('studentDepartmentName');
+                    const studentDepartmentID = document.
+                    getElementById('studentDepartmentID');
+                    const studentEmail = document.getElementById('studentEmail');
+                    const studentPhone = document.getElementById('studentPhone');
+                    const studentGender = document.getElementById('studentGender');
+                    const studentBoD = document.getElementById('studentBoD');
+                    
+                    if (!studentID.value.trim()) {
+                        alert('يرجى إدخال رقم الطالب');
+                        return;
+                    }
+                    
+                    if (!studentEnName.value.trim()) {
+                        alert('يرجى إدخال الاسم باللغة الإنجليزية');
+                        return;
+                    }
+                    
+                    if (!studentArbName.value.trim()) {
+                        alert('يرجى إدخال الاسم باللغة العربية');
+                        return;
+                    }
+                    
+                    if (!studentPassword.value.trim()) {
+                        alert('يرجى إدخال كلمة المرور');
+                        return;
+                    }
+                    
+                    if (studentPassword.value.length < 6) {
+                        alert('يجب أن تكون كلمة المرور على الأقل 6 أحرف');
+                        return;
+                    }
+                    
+                    if (!studentDepartmentName.value) {
+                        alert('يرجى اختيار القسم');
+                        return;
+                    }
+                    
+                    if (!studentDepartmentID.value.trim()) {
+                        alert('يرجى إدخال رقم القسم');
+                        return;
+                    }
+                    
+                    if (!studentEmail.value.trim()) {
+                        alert('يرجى إدخال البريد الإلكتروني');
+                        return;
+                    }
+                    
+                    if (!studentPhone.value.trim()) {
+                        alert('يرجى إدخال رقم الهاتف');
+                        return;
+                    }
+                    
+                    if (!studentGender.value) {
+                        alert('يرجى اختيار الجنس');
+                        return;
+                    }
+                    
+                    if (!studentBoD.value) {
+                        alert('يرجى إدخال تاريخ الميلاد');
+                        return;
+                    }
+                    
+                    // Store student data in localStorage (in a real app, this would be sent to a server)
+                    const studentData = {
+                        student_ID: studentID.value,
+                        student_En_Name: studentEnName.value,
+                        student_Arb_Name: studentArbName.value,
+                        student_Password: studentPassword.value,
+                        student_department_Name: studentDepartmentName.value,
+                        student_department_id: studentDepartmentID.value,
+                        student_Email: studentEmail.value,
+                        student_phone: studentPhone.value,
+                        student_Gender: studentGender.value,
+                        student_BoD: studentBoD.value
+                    };
+                    
+                    // Save to localStorage
+                    localStorage.setItem(`student_${studentID.value}`, JSON.stringify(studentData));
+                    
+                    // Show notification
+                    const notification = document.getElementById('notification');
+                    notification.textContent = 'تم تسجيل الطالب بنجاح!';
+                    notification.classList.add('show');
+                    
+                    setTimeout(() => {
+                        notification.classList.remove('show');
+                    }, 3000);
+                    
+                    // Reset form
+                    studentRegisterForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل القسم - كلية تقنية المعلومات</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <img src="css/images/logo.png" alt="شعار كلية تقنية المعلومات " class="logo">
+                <div>
+                    <h1 class="faculty-name">كلية تقنية المعلومات</h1>
+                    <h2 class="university-name">جامعة بنغازي</h2>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about-us.html" class="nav-link">عن الكلية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="departments.html" class="nav-link">الأقسام</a>
+                </li>
+                <li class="nav-item">
+                    <a href="news.html" class="nav-link">الأخبار والأنشطة</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact-us.html" class="nav-link">اتصل بنا</a>
+                </li>
+                <li class="nav-item">
+                    <a href="student-register.html" class="nav-link">تسجيل الطلاب</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">تسجيل الدخول</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" id="themeToggleBtn">تبديل النمط</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="page-header">
+                <h1 class="page-title" id="deptTitle">تفاصيل القسم</h1>
+                <p class="page-subtitle" id="deptSubtitle">معلومات شاملة عن القسم</p>
+            </div>
+
+            <div class="content-section">
+                <h2 class="section-title">نبذة عن القسم</h2>
+                <p class="content-text" id="deptDescription">
+                    يتم تحميل وصف القسم ديناميكيًا بناءً على المعلمة في الرابط.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2 class="section-title">إحصائيات القسم</h2>
+                <div class="department-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" id="studentCount">0</div>
+                        <div class="stat-label">عدد الطلاب</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="teacherCount">0</div>
+                        <div class="stat-label">عدد المدرسين</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="courseCount">0</div>
+                        <div class="stat-label">عدد المواد</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="creditCount">0</div>
+                        <div class="stat-label">إجمالي الساعات</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2 class="section-title">القائمة الرئيسية</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-header">
+                          <h3 class="card-title">قائمة المدرسين</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>عرض قائمة بأعضاء هيئة التدريس في هذا القسم.</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="context-menu">
+                                <button class="context-btn"><i class="fas fa-ellipsis-v"></i></button>
+                                <div class="context-dropdown">
+                                    <a href="teachers.html?dept=cs" class="context-item">عرض المدرسين</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">المواد الدراسية</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>عرض المواد الدراسية المتاحة في هذا القسم.</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="context-menu">
+                                <button class="context-btn"><i class="fas fa-ellipsis-v"></i></button>
+                                <div class="context-dropdown">
+                                    <a href="courses.html?dept=cs" class="context-item">عرض المواد</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3 class="footer-title">كلية تقنية المعلومات</h3>
+                    <p class="footer-text">جامعة بنغازي - كلية متخصصة في مجال تكنولوجيا المعلومات والاتصالات، تأسست لتقديم تعليم عالي الجودة يواكب التطورات التقنية الحديثة.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">الرئيسية</a></li>
+                        <li><a href="about-us.html" class="footer-link">عن الكلية</a></li>
+                        <li><a href="departments.html" class="footer-link">الأقسام</a></li>
+                        <li><a href="news.html" class="footer-link">الأخبار والأنشطة</a></li>
+                        <li><a href="contact-us.html" class="footer-link">اتصل بنا</a></li>
+                        <li><a href="student-register.html" class="footer-link">تسجيل الطلاب</a></li>
+                        <li><a href="login.html" class="footer-link">تسجيل الدخول</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">معلومات التواصل</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <span class="contact-text">شارع عمر المختار، بنغازي، ليبيا</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                            <span class="contact-text">+218 21 123 4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                            <span class="contact-text">it@uob.edu.ly</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fas fa-globe"></i></span>
+                            <span class="contact-text">www.uob.edu.ly/it</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">أوقات العمل</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>الأحد - الخميس:</strong> 8:00 صباحًا - 4:00 مساءً</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>الجمعة:</strong> 8:00 صباحًا - 1:00 مساءً</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-text"><strong>السبت:</strong> مغلق</span>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <a href="contact-us.html" class="btn btn-primary">إرسل رسالة</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2026 كلية تقنية المعلومات - جامعة بنغازي. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        تم إرسال الرسالة بنجاح!
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Load department data based on URL parameter
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const dept = urlParams.get('dept') || 'cs';
+            
+            // Department data (in a real app, this would come from a database or API)
+            const departments = {
+                cs: {
+                    name: 'علوم الحاسوب',
+                    description: 'يهدف قسم علوم الحاسوب إلى إعداد مختصين في مجال علوم الحاسوب قادرعلى تطوير حلول تقنية مبتكرة وحل المشكلات المعقدة باستخدام أساليب الحوسبة. يركز القسم على الأساسي في علوم الحاسوب مثل الخوارزميات، هياكل البيانات، الذكاء الاصطناعي، وقواعد البيانات.',
+                    students: 245,
+                    teachers: 18,
+                    courses: 32,
+                    credits: 128
+                },
+                is: {
+                    name: 'نظم المعلومات',
+                    description: 'يركز قسم نظم المعلومات على تطوير أنظمة معلومات فعالة تساعد المؤسسات على اتخاذ قرارات استراتيجية مستندة إلى البيانات والمعلومات الدقيقة. يجمع القسم بين مفاهيم تكنولوجيا المعلومات وإدارة الأعمال لتدريب خريجين قادرين على تحليل وتخطيط وتنفيذ نظم المعلومات.',
+                    students: 187,
+                    teachers: 15,
+                    courses: 28,
+                    credits: 112
+                },
+                se: {
+                    name: 'هندسة البرمجيات',
+                    description: 'يهتم قسم هندسة البرمجيات بتطوير وصيانة البرمجيات عالية الجودة باستخدام منهجيات هندسية حديثة تضمن كفاءة الأنظمة وسهولة صيانتها وتوسعها. يركز القسم على دورات في هندسة البرمجيات، ضمان الجودة، اختبار البرمجيات، وإدارة المشاريع البرمجية.',
+                    students: 213,
+                    teachers: 16,
+                    courses: 30,
+                    credits: 120
+                },
+                net: {
+                    name: 'الشبكات',
+                    description: 'يقدم قسم الشبكات برامج دراسية متخصصة في تصميم وبناء وإدارة الشبكات والأنظمة الأمنية، مع التركيز على تقنيات الاتصالات الحديثة والأمن السيبراني. يشمل القسم دورات في الشبكات، الأمن السيبراني، الحوسبة السحابية، وإنترنت الأشياء.',
+                    students: 156,
+                    teachers: 12,
+                    courses: 25,
+                    credits: 100
+                }
+            };
+            
+            // Update page content
+            const deptData = departments[dept] || departments.cs;
+            
+            document.getElementById('deptTitle').textContent = deptData.name;
+            document.getElementById('deptSubtitle').textContent = 'كلية تقنية المعلومات ${deptData.name}';
+            document.getElementById('deptDescription').textContent = deptData.description;
+            document.getElementById('studentCount').textContent = deptData.students;
+            document.getElementById('teacherCount').textContent = deptData.teachers;
+            document.getElementById('courseCount').textContent = deptData.courses;
+            document.getElementById('creditCount').textContent = deptData.credits;
+            
+            // Update context menu links
+            document.querySelectorAll('.context-item').forEach(item => {
+                if (item.textContent.includes('عرض المدرسين')) {
+                    item.href =' teachers.html?dept=${dept}';
+                } else if (item.textContent.includes('عرض المواد')) {
+                    item.href = 'courses.html?dept=${dept}';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
